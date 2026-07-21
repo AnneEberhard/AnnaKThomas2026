@@ -70,7 +70,8 @@ const functionMap = {
 async function init() {
   await includeHTML();
   await loadGeneralData();
-  await setTimeout(checkBrowserLanguage, 100);
+  setTimeout(checkBrowserLanguage, 100);
+  initSidebar()
   //jsonify();
 }
 
@@ -124,7 +125,7 @@ async function fetchJSON(path) {
  * checks the browser language and sets language accordingly
  * initializes rendering in the respective language
  */
-async function checkBrowserLanguage() {
+function checkBrowserLanguage() {
   if (browserLanguage.startsWith("de")) {
     german();
   } else {
@@ -310,5 +311,3 @@ function renderNav(siteId, divId) {
     console.log(`SiteId '${siteId}' not found in navigation data`);
   }
 }
-
-

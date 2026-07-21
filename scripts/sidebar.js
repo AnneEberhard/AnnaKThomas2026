@@ -1,7 +1,10 @@
-document.addEventListener("DOMContentLoaded", initSidebar);
+//document.addEventListener("DOMContentLoaded", initSidebar);
 
 async function initSidebar() {
   const gallery = document.getElementById("sidebar");
+  if (!gallery || typeof siteImages === "undefined") {
+    return;
+  }
   renderSidebarDiv(gallery);
 }
 
