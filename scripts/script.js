@@ -5,7 +5,6 @@
  * upper part is rendered via renderMainSite
  */
 function renderHomePage() {
-  initSidebar();
   renderMainSite("home");
   renderHomeOverview();
   renderAboutMe("about");
