@@ -1,0 +1,261 @@
+[
+  {
+    "name": { "de": "Anabellánien", "en": "Anabellánia" },
+    "description": {
+      "de": "Südlich der Mittleren Berge, genannt das Land der Zauber",
+      "en": "South of the Middle Mountains, called the Land of Charms"
+    }
+  },
+  {
+    "name": { "de": "Bel’lay", "en": "Bel'lay" },
+    "description": {
+      "de": "Stadt und Land nahe der Östlichen Berge",
+      "en": "City and countryside near the Eastern Mountains"
+    }
+  },
+  {
+    "name": { "de": "Brinan", "en": "Brinan" },
+    "description": {
+      "de": "Hauptstadt von Anabellánien",
+      "en": "Capital of Anabellánia"
+    }
+  },
+  {
+    "name": { "de": "Cargoley", "en": "Cargoley" },
+    "description": {
+      "de": "Felsenlandschaft östlich der Steppe von Galamind",
+      "en": "Rocky landscape east of Galamind's steppe"
+    }
+  },
+  {
+    "name": { "de": "Doramúr", "en": "Doramúr" },
+    "description": {
+      "de": "Felsenlandschaft nördlich von Rovadán",
+      "en": "Rocky landscape north of Rovadán"
+    }
+  },
+  {
+    "name": { "de": "Dorf der Zwei Flüsse", "en": "Village of Two Rivers" },
+    "description": {
+      "de": "Am Fuß der Südlichen Berge, Zusammenfluss des Rashko aus dem Kalten und dem Heißen Fluss",
+      "en": "At the foot of the Southern Mountains, the confluence of the Râshko from the Cold and Hot Rivers"
+    }
+  },
+  {
+    "name": { "de": "Ebene von Nordam", "en": "Plain of Nordam" },
+    "description": {
+      "de": "Nördlich von Raja",
+      "en": "North of Raja"
+    }
+  },
+  {
+    "name": { "de": "Elau", "en": "Elau" },
+    "description": {
+      "de": "Stadt am westlichen Meer, berühmt für seine Klippen",
+      "en": "On the western sea, famous cliffs"
+    }
+  },
+  {
+    "name": { "de": "Fyrn", "en": "Fyrn" },
+    "description": {
+      "de": "Handelsplatz in Ghulden",
+      "en": "Trading place in Ghulden"
+    }
+  },
+  {
+    "name": { "de": "Galamind", "en": "Galamind" },
+    "description": {
+      "de": "Steppenland im Norden Thuráns, wird regiert von der Burg Galaminds Horst",
+      "en": "Steppe land in the north of Thurán, is ruled by the castle Galaminds Horst"
+    }
+  },
+  {
+    "name": { "de": "Ghulden", "en": "Ghulden" },
+    "description": {
+      "de": "Östlich der Mittleren Berge",
+      "en": "East of the Middle Mountains"
+    }
+  },
+  {
+    "name": { "de": "Gosro", "en": "Gosro" },
+    "description": {
+      "de": "Handelsstation nahe der Tiefen Sümpfe",
+      "en": "Trading post east of the swamps"
+    }
+  },
+  {
+    "name": { "de": "Iluin", "en": "Iluin" },
+    "description": {
+      "de": "Burg östlich des Sestrel",
+      "en": "Castle east of the Sestrel"
+    }
+  },
+  {
+    "name": { "de": "Julissa", "en": "Julissa" },
+    "description": {
+      "de": "Größte Stadt am Ostrand der Wüste",
+      "en": "Largest city on the eastern edge of the desert"
+    }
+  },
+  {
+    "name": { "de": "K’Landen", "en": "K'Landen" },
+    "description": {
+      "de": "Burg über dem Stillen Rash, Hauptsitz von Manaro",
+      "en": "Castle above the Still Râsh, two days ride from Tajinin"
+    }
+  },
+  {
+    "name": { "de": "K’Münden", "en": "K'Münden" },
+    "description": {
+      "de": "Dorf am Zusammenfluss von Wildem und Stillem Rash, gehört zu K’Landen",
+      "en": "Village at the confluence of Wild and Still Râsh, belongs to K'Landen"
+    }
+  },
+  {
+    "name": { "de": "K’Springen", "en": "K'Springen" },
+    "description": {
+      "de": "Kleine Burg am Rashkosee, wo Stiller und Wilder Rash entspringen, gehört zu K’Landen",
+      "en": "Small castle at Lake Râshko, where Stiller and Wilder Râsh rise, belongs to K'Landen"
+    }
+  },
+  {
+    "name": { "de": "Kán", "en": "Kán" },
+    "description": {
+      "de": "Fluss von den Östlichen Bergen zum Meer",
+      "en": "River from the Eastern Mountains to Sea"
+    }
+  },
+  {
+    "name": { "de": "Kánsee", "en": "Lake Kán" },
+    "description": {
+      "de": "Gespeist vom Kán, Tzurkan und Kaylabess an den Ufern",
+      "en": "Inland lake fed by the Kán, Tzurkan and Kaylabess lie on the shores"
+    }
+  },
+  {
+    "name": { "de": "Kaylabess", "en": "Kaylabess" },
+    "description": {
+      "de": "Handelsstation, Ort des Hauptmarktes des Südens",
+      "en": "Trading station, place of the main market of the south"
+    }
+  },
+  {
+    "name": { "de": "Klysion", "en": "Klysion" },
+    "description": {
+      "de": "Nördlich der Mittleren Berge, berühmt für seine Gelehrten und seinen Dritten Hof, genannt das Land der Weisen",
+      "en": "North of the Middle Mountains, famous for its scholars and its Third Court"
+    }
+  },
+  {
+    "name": { "de": "Langer Hügel", "en": "Long Hill" },
+    "description": {
+      "de": "Ort in Raja, an dem Jans Großvater erschlagen wurde",
+      "en": "Place in Raja where Jan's grandfather was slain"
+    }
+  },
+  {
+    "name": { "de": "Maraken", "en": "Maraken" },
+    "description": {
+      "de": "Südlich von Bel’lay",
+      "en": "South of Bel'lay"
+    }
+  },
+  {
+    "name": { "de": "Meandria", "en": "Meandria" },
+    "description": {
+      "de": "Dorf südlich von Kaylabess",
+      "en": "Village south of Kaylabess"
+    }
+  },
+  {
+    "name": { "de": "Miralsee", "en": "Lake Miral" },
+    "description": {
+      "de": "Südlich von Anabellánien, nimmt das Wasser aus den zwei Flüssen aus, die Anabellánien umschließen, hat keinen sichtbaren Abfluss",
+      "en": "South of Anabellánia, receives water from the two rivers that surround Anabellánia, has no visible outflow"
+    }
+  },
+  {
+    "name": { "de": "Ödland", "en": "Wasteland" },
+    "description": {
+      "de": "Im Nordosten Thuráns, arm an Landwirtschaft, aber reich an Bodenschätzen",
+      "en": "In northeastern Thurán, poor in agriculture but rich in mineral resources"
+    }
+  },
+  {
+    "name": { "de": "Raja", "en": "Raja" },
+    "description": {
+      "de": "Im Westen Thuráns, Gebiet der rivalisierenden Bauern",
+      "en": "In the west of Thurán, territory of rival farmers"
+    }
+  },
+  {
+    "name": { "de": "Rashko", "en": "Râshko" },
+    "description": {
+      "de": "Größter Fluss Thuráns, entsteht aus den zwei Zauberflüssen, teilt sich im Verlauf in den Stillen und den Wilden Rash, die sich im Norden Thuráns wieder zum Rashko vereinen",
+      "en": "Great river through Thurán, originates from the two magic rivers, divides in the course into the Silent and the Wild Râsh, which unite again in the north of Thurán to form the Râshko."
+    }
+  },
+  {
+    "name": { "de": "Rovadán", "en": "Rovadán" },
+    "description": {
+      "de": "Sitz der Herren des Westrandes der Wüste",
+      "en": "Seat of the lords of the western edge of the desert"
+    }
+  },
+  {
+    "name": { "de": "Samaya", "en": "Samaya" },
+    "description": {
+      "de": "Dorf südlich der Ebenen des Sestrel",
+      "en": "Village south of the plains of the Sestrel"
+    }
+  },
+  {
+    "name": { "de": "Sangal", "en": "Sangal" },
+    "description": {
+      "de": "Größere Stadt südlich von Kaylabess",
+      "en": "Larger trading town south of Kaylabess"
+    }
+  },
+  {
+    "name": { "de": "Schroffe Berge", "en": "Rugged Mountains" },
+    "description": {
+      "de": "An der Ostküste Thuráns, Heimat der Zwerge",
+      "en": "On the east coast of Thurán, home of the dwarves"
+    }
+  },
+  {
+    "name": { "de": "Sestrel", "en": "Sestrel" },
+    "description": {
+      "de": "Fluss im Nordosten Thuráns",
+      "en": "River in the northeast of Thurán"
+    }
+  },
+  {
+    "name": { "de": "Tadschinin", "en": "Tajinin" },
+    "description": {
+      "de": "Stadt nördlich der Ebene von Nordam",
+      "en": "City north of the plain of North Am"
+    }
+  },
+  {
+    "name": { "de": "Tiefe Sümpfe", "en": "" },
+    "description": {
+      "de": "Heimat der Sumpfhexen",
+      "en": ""
+    }
+  },
+  {
+    "name": { "de": "Tzurkan", "en": "Tzurkan" },
+    "description": {
+      "de": "Burg am Rande des Kánsees",
+      "en": "Castle on the edge of Lake Kán"
+    }
+  },
+  {
+    "name": { "de": "Wettergebirge", "en": "Weather mountains" },
+    "description": {
+      "de": "Gebirgskette in den Östlichen Bergen",
+      "en": "Mountain range in the Eastern Mountains"
+    }
+  }
+]

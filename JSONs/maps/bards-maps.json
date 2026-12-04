@@ -1,0 +1,20 @@
+[{
+  "title": {
+    "de": "Nord-Thurán",
+    "en": "Northern Thurán"
+  },
+  "links": {
+    "de": "/assets/img/nord-thuran.png",
+    "en": "/assets/img/northern-thuran.png"
+  }
+},
+{
+  "title": {
+    "de": "Süd-Thurán",
+    "en": "Southern Thurán"
+  },
+  "links": {
+    "de": "/assets/img/sued-thuran.png",
+    "en": "/assets/img/southern-thuran.png"
+  }
+}]

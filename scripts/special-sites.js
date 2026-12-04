@@ -197,6 +197,7 @@ function renderSourcesSite(bookId) {
   const booksWithSpecialSource = ["children", "counts"];
   const booksWithSpecialGlossary = ["time", "bards"];
   const booksWithMapsAndSources = ["frida"];
+  const booksWithMapsAndCountries = ["bards"];
   const booksWithMapsLinks = ["counts"];
   if (booksWithGlossaries.includes(bookId)) {
     renderGlossary(bookId, "norm");
@@ -212,6 +213,10 @@ function renderSourcesSite(bookId) {
   }
   if (booksWithMapsAndSources.includes(bookId)) {
     renderMapsAndSources(bookId);
+  }
+  if (booksWithMapsAndCountries.includes(bookId)) {
+    renderMaps(bookId);
+    renderCountries(bookId);
   }
   if (booksWithMapsLinks.includes(bookId)) {
     renderMapLinks(bookId);
@@ -237,6 +242,7 @@ async function renderMaps(bookId) {
   let sourceData = await findDataById("maps", bookId);
   let divId = bookId + "Maps";
   let targetDiv = document.getElementById(divId);
+  targetDiv.innerHTML = "";
   for (item of sourceData) {
     let title = item.title[setLanguage];
     let imgSrc = item.links[setLanguage];
@@ -370,6 +376,78 @@ function generateSpecialGlossaryTable(glossary) {
         <th>${setLanguage === "de" ? "Beschreibung" : "Description"}</th>
       </tr>`;
   for (let term of glossary) {
+    templateHTML += `
+      <tr>
+        <td class="personageName">${term.name[setLanguage]}</td> 
+        <td>${term.description[setLanguage]}</td>
+      </tr>`;
+  }
+  templateHTML += `</table></div>
+          </details>`;
+  return templateHTML;
+}
+
+// functions for glossary tables
+
+/**
+ * initializes rendering of the countries
+ * @param {string} bookId - id for respective books such as masks
+ * @param {string} mode - whether normal (name is the same) or special (name changes with language)
+ */
+async function renderCountries(bookId) {
+  let countries = await findDataById("countries", bookId);
+  let divId = bookId + "Countries";
+  let targetDiv = document.getElementById(divId);
+  targetDiv.innerHTML = "";
+  targetDiv.innerHTML = generateCountriesTemplate(countries);
+}
+
+/**
+ * renders overall template for countries
+ * @param {Object[]} Countries - respective countries
+ * @param {string} mode - whether normal (name is the same) or special (name changes with language)
+ * @returns {HTMLElement} html template
+ */
+function generateCountriesTemplate(countries) {
+  let templateHTML = generateCountriesHeader();
+  templateHTML += generateCountriesTable(countries);
+  return templateHTML;
+}
+
+/**
+ * renders header for Countries based on set language
+ * @returns {HTMLElement} html template
+ */
+function generateCountriesHeader() {
+  let templateHTML = "";
+  let headline;
+  if (setLanguage == "de") {
+    headline = "Länder und Gebiete";
+  } else {
+    headline = "Countries and territories";
+  }
+  templateHTML = /*html*/ `
+  <h2>${headline}</h2>`;
+  return templateHTML;
+}
+
+
+/**
+ * renders table Countries based on set language
+ * @param {Object[]} countries - respective Countries
+ * @returns {HTMLElement} html template
+ */
+function generateCountriesTable(countries) {
+  let templateHTML = `
+  <details class="table-box">
+            <summary>show</summary>
+            <div class="table-wrapper">
+    <table class="contentTable">
+      <tr>
+        <th class="personageName">Name</th>
+        <th>${setLanguage === "de" ? "Beschreibung" : "Description"}</th>
+      </tr>`;
+  for (let term of countries) {
     templateHTML += `
       <tr>
         <td class="personageName">${term.name[setLanguage]}</td> 
