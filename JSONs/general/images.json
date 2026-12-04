@@ -42,8 +42,7 @@
             "/assets/img/covers/sumpfzauber.jpg",
             "/assets/img/covers/weltenringen.jpg"
         ],
-        "imagesEN": ["/assets/img/covers/elvenWay1.jpg",
-        "/assets/img/covers/elvenWay2.jpg"],
+        "imagesEN": ["/assets/img/covers/elvenWay1.jpg"],
         "linksDE": ["/booksites/bards-of-thuran.html"],
         "linksEN": ["/booksites/bards-of-thuran.html"]
     },

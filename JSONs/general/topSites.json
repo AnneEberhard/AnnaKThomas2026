@@ -24,6 +24,10 @@
             "url": "#bardsMaps"
           },
           {
+            "text": "Länder und Gebiete",
+            "url": "#bardsCountries"
+          },
+          {
             "text": "Begriffsverzeichnis",
             "url": "#bardsGlossary"
           },
@@ -70,6 +74,10 @@
             "url": "#bardsMaps"
           },
           {
+            "text": "Countries and Territories",
+            "url": "#bardsCountries"
+          },
+          {
             "text": "Glossary",
             "url": "#bardsGlossary"
           },
@@ -82,7 +90,7 @@
             "url": "/bonus-chapters/bonus-elven-way.html"
           },
           {
-            "text": "Bonus chapter Eleven Way - Swamp Magic",
+            "text": "Bonus chapter Elven Way - Swamp Magic",
             "url": "/bonus-chapters/bonus-elven-swamp.html"
           },
           {
