@@ -4,40 +4,635 @@
     "de": "",
     "en": "",
     "members": [
-      {
-        "name": "tbf",
-        "de": "tbf",
-        "en": "tbf"
-      },
-      {
-        "name": "tbf",
-        "de": "tbf",
-        "en": "tbf"
-      },
-      {
-        "name": "",
-        "de": "",
-        "en": ""
-      },
-      {
-        "name": "",
-        "de": "",
-        "en": ""
-      },
-      {
-        "name": "",
-        "de": "",
-        "en": ""
-      },
-      {
-        "name": "",
-        "de": "",
-        "en": ""
-      },
-      {
-        "name": "",
-        "de": "",
-        "en": ""
+  {
+    "name": "Acana",
+    "de": "Herrin von Anabellánien, Schülerin Weegas",
+    "en": "Lady of Anabellánia, Disciple of Weega"
+  },
+  {
+    "name": "Achalithen",
+    "de": "Musiker, tragen den Acha’dor um den Hals",
+    "en": "Musicians, wear the Acha'dor around their necks"
+  },
+  {
+    "name": "Achjony",
+    "de": "Mitglied der Achalithen, genannt die Mutter",
+    "en": "Member of the Achaliths, called the Mother"
+  },
+  {
+    "name": "Akayu",
+    "de": "Oberster Anführer der Stämme der Weiten Steppen",
+    "en": "Supreme leader of the tribes of the Vast Steppes"
+  },
+  {
+    "name": "Alruthe",
+    "de": "Die Weise Frau, Mutter von Sinaîs und Mirja",
+    "en": "Elf, called the Wise, mother of Sinaîs and Mirja"
+  },
+  {
+    "name": "Aruna",
+    "de": "Die Waise, Auserwählte Cassiopeias",
+    "en": "The Orphan, Chosen One of Cassiopeia"
+  },
+  {
+    "name": "Ayrelie",
+    "de": "Erste von Ladokes Töchtern",
+    "en": "First of Ladoke's Daughters"
+  },
+  {
+    "name": "Baschi",
+    "de": "Ururgroßvater von Hozin von Julissa",
+    "en": "Great-great-grandfather of Hozin of Julissa"
+  },
+  {
+    "name": "Bechteling",
+    "de": "Händler in Kaylabess",
+    "en": "Merchant in Kaylabess"
+  },
+  {
+    "name": "Becu",
+    "de": "Jäger",
+    "en": "Hunter"
+  },
+  {
+    "name": "Bergend",
+    "de": "Leiter von Klysions Drittem Hof",
+    "en": "Leader of Klysion's Third Court"
+  },
+  {
+    "name": "Berreline",
+    "de": "Mutter von Ladokes Töchtern",
+    "en": "Mother of Ladoke's Daughters"
+  },
+  {
+    "name": "Billina",
+    "de": "Mädchen aus Thonash Illiads Dorf Beller’ut",
+    "en": "Girl from Thonash Illiad's village Beller'ut"
+  },
+  {
+    "name": "Bondrich",
+    "de": "Zwerg aus den Schroffen Bergen",
+    "en": "Dwarf from the Rugged Mountains"
+  },
+  {
+    "name": "Bovyn",
+    "de": "Junger Mann vom Ufer des Kán, Sonalahs Bruder",
+    "en": "Young man from the bank of the Kán, Sonalah's brother"
+  },
+  {
+    "name": "Branwen",
+    "de": "Die Wanderin",
+    "en": "The Wanderer"
+  },
+  {
+    "name": "Brusikel",
+    "de": "Priester",
+    "en": "Priest"
+  },
+  {
+    "name": "Bajul",
+    "de": "aus Ödland, Jans bester Freund",
+    "en": "from Wasteland, Jan's best friend"
+  },
+  {
+    "name": "Caro",
+    "de": "Arunas Gefährte, Meisterdieb von Thurán",
+    "en": "Aruna's companion, master thief of Thurán"
+  },
+  {
+    "name": "Cassiopeia",
+    "de": "Eine der Schwestern",
+    "en": "One of the Sisters"
+  },
+  {
+    "name": "Cheyenne",
+    "de": "Studentin, Evas Mitbewohnerin",
+    "en": "Student, Thea's co-tenant"
+  },
+  {
+    "name": "Cleo",
+    "de": "Janns Pferd",
+    "en": "Jann's horse"
+  },
+  {
+    "name": "Cris Deren",
+    "de": "Janns Großvater",
+    "en": "Jann's Grandfather"
+  },
+  {
+    "name": "Dareélle",
+    "de": "Sammlerin im Nordwesten Thuráns, Mutter von Vaya",
+    "en": "Collector in the northwest of Thurán, mother of Vaya"
+  },
+  {
+    "name": "De’ylanìra",
+    "de": "Oberste Moris",
+    "en": "Supreme moris"
+  },
+  {
+    "name": "Derjam Klysion",
+    "de": "Kronprinz von Klysion",
+    "en": "Crown Prince of Klysion"
+  },
+  {
+    "name": "Dijo Katschinsi",
+    "de": "Händlersohn aus Gosro",
+    "en": "Merchant's son from Gosro"
+  },
+  {
+    "name": "Domric",
+    "de": "Junger Dieb in Maraken",
+    "en": "Young thief in Maraken"
+  },
+  {
+    "name": "Dona",
+    "de": "Dienstmädchen auf Galaminds Horst",
+    "en": "Maid at Galamind's Eyrie"
+  },
+  {
+    "name": "Doriane",
+    "de": "Auszubildende an der Schule der Schwestern",
+    "en": "Student at the School of the Sisters"
+  },
+  {
+    "name": "Elecandra",
+    "de": "Überlebender Zwilling, Magierin",
+    "en": "Surviving twin, magician"
+  },
+  {
+    "name": "Enyca",
+    "de": "Junge Mutter in den Sanften Bergen, Frau von Rabyn",
+    "en": "Young mother in the Gentle Mountains, wife of Rabyn"
+  },
+  {
+    "name": "Thea Grotewold",
+    "de": "Studentin",
+    "en": "Student"
+  },
+  {
+    "name": "Fahlo Rovadán",
+    "de": "Herr von Rovadán",
+    "en": "Lord of Rovadán"
+  },
+  {
+    "name": "Falsyl",
+    "de": "Räuber in Maraken, Bruder von Domric",
+    "en": "Robber in Maraken, Domric's brother"
+  },
+  {
+    "name": "Fianne von Galamind",
+    "de": "Dame von Galaminds Horst",
+    "en": "Lady of Galamind's Eyrie"
+  },
+  {
+    "name": "Forald",
+    "de": "Bauernjunge aus Raja",
+    "en": "Farmer's son of Raja"
+  },
+  {
+    "name": "Gaj von Anabellánien",
+    "de": "Herr von Anabellánien, Vater von Acana",
+    "en": "Lord of Anabellánia, Acanà's father"
+  },
+  {
+    "name": "Galen",
+    "de": "Reisender in Maraken, verheiratet mit Melya",
+    "en": "Traveler in Maraken, married to Melya"
+  },
+  {
+    "name": "Gareno",
+    "de": "Werdender Kopfgeldjäger",
+    "en": "Budding bounty hunter"
+  },
+  {
+    "name": "Garisha",
+    "de": "Hexe der Jäger, Mutter von Xodu",
+    "en": "Shaman of the hunters, mother of Xodu"
+  },
+  {
+    "name": "Garmak",
+    "de": "Händler in Kaylabess",
+    "en": "Merchant in Kaylabess"
+  },
+  {
+    "name": "Gilloy",
+    "de": "Mann aus Kaylabess",
+    "en": "Man of Kaylabess"
+  },
+  {
+    "name": "Gorman",
+    "de": "Zauberer an der Küste",
+    "en": "Mage on the coast"
+  },
+  {
+    "name": "Gotrec Klysion",
+    "de": "Kronprinz von Klysion, Derjams Neffe",
+    "en": "Crown Prince of Klysion, Derjam's nephew"
+  },
+  {
+    "name": "Guftus, Meister",
+    "de": "Reicher Händler im Nordwesten Thuráns, Vater von Vaya",
+    "en": "Rich merchant in northwest Thurán, father of Vaya"
+  },
+  {
+    "name": "Guhan",
+    "de": "Tyrels Ehefrau",
+    "en": "Tyrel's wife"
+  },
+  {
+    "name": "Gülyen",
+    "de": "Kunsthandwerker, der vor vielen Jahrhunderten lebte",
+    "en": "Artisan who lived many centuries ago"
+  },
+  {
+    "name": "Gwenvar",
+    "de": "Profikämpfer",
+    "en": "Professional fighter"
+  },
+  {
+    "name": "Helly",
+    "de": "Reisende in Maraken, Schwester von Res",
+    "en": "Traveler in Maraken, sister of Res"
+  },
+  {
+    "name": "Herrif",
+    "de": "Ehemaliger Schüler Weegas",
+    "en": "Former Disciple of Weega"
+  },
+  {
+    "name": "Hessing",
+    "de": "Reisender in Maraken",
+    "en": "Traveler in Maraken"
+  },
+  {
+    "name": "Höllenbrut/Hellspawn",
+    "de": "Garenos Kemalar",
+    "en": "Gareno's kemalar"
+  },
+  {
+    "name": "Hozin",
+    "de": "Herr von Julissa",
+    "en": "Lord of Julissa"
+  },
+  {
+    "name": "Inotaj",
+    "de": "Palastmeister von Brinan",
+    "en": "Brinan's Palace Master"
+  },
+  {
+    "name": "Irionne",
+    "de": "Ayrelies jüngere Schwester, Nizone",
+    "en": "Ayrelie's younger sister, Nizon"
+  },
+  {
+    "name": "Jäger",
+    "de": "Volk des Regenwaldes",
+    "en": "Rainforest people"
+  },
+  {
+    "name": "Jalis",
+    "de": "Akrobatin auf Klysions Drittem Hof",
+    "en": "Acrobat on Klysion's Third Court"
+  },
+  {
+    "name": "Jann Deren",
+    "de": "Waisenjunge aus Raja",
+    "en": "Orphan boy from Raja"
+  },
+  {
+    "name": "Jelli",
+    "de": "Händlersohn aus Kaylabess",
+    "en": "Merchant's son from Kaylabess"
+  },
+  {
+    "name": "Jônes",
+    "de": "Ausbilder von Ladokes Töchtern, Erster Ratgeber",
+    "en": "Ladoke's Daughters' instructor, first advisor"
+  },
+  {
+    "name": "Joresis Tuchler",
+    "de": "Händlersohn aus Gosro",
+    "en": "Merchant's son from Gosro"
+  },
+  {
+    "name": "Joria",
+    "de": "Wollhändlerin in Ghulden",
+    "en": "Wool merchant in Ghulden"
+  },
+  {
+    "name": "Keito Rovadán",
+    "de": "Jüngster Bruder von Fahlo, Eroberer Anabellánies",
+    "en": "Youngest brother of Fahlo, conqueror of Anabellánia"
+  },
+  {
+    "name": "Ker",
+    "de": "Hexer des kalten Wassers",
+    "en": "Witch of cold water"
+  },
+  {
+    "name": "Kerin Hegenau",
+    "de": "Händlersohn aus Gosro",
+    "en": "Merchant's son from Gosro"
+  },
+  {
+    "name": "Kiana",
+    "de": "Einstige Verlobte von Thonash Illiad",
+    "en": "Former fiancée of Thonash Illiad"
+  },
+  {
+    "name": "Ladoke",
+    "de": "Magier und Kunsthandwerker, vor tausend Jahren verstorben",
+    "en": "Magician and artisan, died a thousand years ago"
+  },
+  {
+    "name": "Larissa",
+    "de": "Acanas Pferd",
+    "en": "Acanà's horse"
+  },
+  {
+    "name": "Leric von Galamind",
+    "de": "Herr von Galaminds Horst",
+    "en": "Lord of Galamind's Eyrie"
+  },
+  {
+    "name": "Lijys",
+    "de": "Manaro von K'Landens Schwester, Mutter von Torristan",
+    "en": "Sister of Manaro of K'Landen, mother of Torristan"
+  },
+  {
+    "name": "Lomo",
+    "de": "Wache aus Bel’lay",
+    "en": "Guard from Bel'lay"
+  },
+  {
+    "name": "Lummesa",
+    "de": "Toter Zwilling, Zauberin",
+    "en": "Dead twin, magician"
+  },
+  {
+    "name": "Lünie",
+    "de": "Prinzessin von Klysion, Gotrecs jüngere Schwester",
+    "en": "Princess of Klysion, Gotrec's younger sister"
+  },
+  {
+    "name": "Lyssa",
+    "de": "Hexe des heißen Wassers",
+    "en": "With of hot water"
+  },
+  {
+    "name": "Madame Zindel",
+    "de": "Händlerin in Kaylabess",
+    "en": "Merchant in Kaylabess"
+  },
+  {
+    "name": "Maja",
+    "de": "Prinzessin von Anabellánien",
+    "en": "Princess of Anabellánia"
+  },
+  {
+    "name": "Manaro",
+    "de": "Burgherr von K’Landen, Freund Derjams",
+    "en": "Castel lord of K'Landen, Derjam's friend"
+  },
+  {
+    "name": "Marinu",
+    "de": "Alte Frau aus Thonash Illiads Heimatdorf Beller’ut",
+    "en": "Old woman from Thonash Illiad's native village Beller'ut"
+  },
+  {
+    "name": "May-Linn",
+    "de": "Wirtstochter nahe Tadschinin",
+    "en": "innkeeper daughter near Tajinin"
+  },
+  {
+    "name": "Mechile",
+    "de": "Zalets jüngere Schwester",
+    "en": "Zalet's younger sister"
+  },
+  {
+    "name": "Melya",
+    "de": "Hessings Tochter, verheiratet mit Galen",
+    "en": "Hessing's daughter, married to Galen"
+  },
+  {
+    "name": "Mia von Anabellánien",
+    "de": "Prinzessin von Anabellánien",
+    "en": "Princess of Anabellánia"
+  },
+  {
+    "name": "Mirja",
+    "de": "Gefährtin des Herrn von Anabellánien, Tochter Alruthes, Mutter Acanas",
+    "en": "Mate of the Lord of Anabellánia, daughter of Alruthe, mother of Acanà"
+  },
+  {
+    "name": "Mery",
+    "de": "Mädchen aus Samaya, von den Treibern entführt",
+    "en": "Girl from Samaya, kidnapped by the drivers"
+  },
+  {
+    "name": "Mistviech/Shithead",
+    "de": "Pelos Kemalar",
+    "en": "Pelo's kemalar"
+  },
+  {
+    "name": "Nalyne",
+    "de": "Jalis’ Nichte, Akrobatin",
+    "en": "Jalis' niece, acrobat"
+  },
+  {
+    "name": "Niturio",
+    "de": "Werdender Kopfgeldjäger",
+    "en": "Budding bounty hunter"
+  },
+  {
+    "name": "Nolis",
+    "de": "Perryms jüngerer Bruder",
+    "en": "Perrym's younger brother"
+  },
+  {
+    "name": "Nsea’ry",
+    "de": "Drache in den Östlichen Bergen, genannt Der Alte Weise",
+    "en": "Dragon in the Eastern Mountains, called the Old Wise One"
+  },
+  {
+    "name": "Nycas",
+    "de": "Prinz von Anabellánien",
+    "en": "Prince of Anabellánia"
+  },
+  {
+    "name": "Okíl",
+    "de": "Asket",
+    "en": "Ascetic"
+  },
+  {
+    "name": "Oldo Rovadán",
+    "de": "Mittlerer Bruder von Fahlo",
+    "en": "Middle brother of Fahlo"
+  },
+  {
+    "name": "Otaki",
+    "de": "Steppenprinzessin der Weiten Steppen",
+    "en": "steppe princess of the Vast Steppes"
+  },
+  {
+    "name": "Pelo",
+    "de": "Werdender Kopfgeldjäger",
+    "en": "Budding bounty hunter"
+  },
+  {
+    "name": "Perrym",
+    "de": "Junger Gastwirt in den Sanften Bergen",
+    "en": "Young innkeeper in the Gentle Mountains"
+  },
+  {
+    "name": "Pokume",
+    "de": "Anführer der Reiter von Otakis Stamm in den Weiten Steppen",
+    "en": "Leader of the riders of Otaki's tribe in the Vast Steppes"
+  },
+  {
+    "name": "Quinna",
+    "de": "Hausmädchen in Anabellánien",
+    "en": "Maid in Anabellánia"
+  },
+  {
+    "name": "Rawenzan / Rabyn",
+    "de": "Kopfgeldjäger",
+    "en": "Bounty hunter"
+  },
+  {
+    "name": "Res",
+    "de": "Reisender in Maraken, Zarzas und Hessings jüngster Sohn",
+    "en": "Traveler in Maraken, Zarza and Hessing's youngest son"
+  },
+  {
+    "name": "Respa Hegenau",
+    "de": "Händlertochter aus Gosro",
+    "en": "Merchant's daughter from Gosro"
+  },
+  {
+    "name": "Richa",
+    "de": "Janns Maultier, das ihn von Raja bis nach Klysion bringt",
+    "en": "Jann's mule that takes him from Raja to Klysion"
+  },
+  {
+    "name": "Sinaîs",
+    "de": "Mächtigste Elfe von Thurán, Tochter von Alruthe",
+    "en": "Most powerful elf of Thurán, daughter of Alruthe"
+  },
+  {
+    "name": "Sonalah",
+    "de": "Junge Frau vom Ufer des Kán, Bovyns Schwester",
+    "en": "Young woman from the bank of the Kán, Bovyn's sister"
+  },
+  {
+    "name": "Sturer Gaul/Stubborn Nag",
+    "de": "Bajuls Kemalar",
+    "en": "Bajul's kemalar"
+  },
+  {
+    "name": "Syl",
+    "de": "Rabyns jüngste Tochter",
+    "en": "Rabyn's youngest daughter"
+  },
+  {
+    "name": "Tajla",
+    "de": "Tochter des Palastmeister von Anabellánien",
+    "en": "Daughter of the palace master of Anabellánia"
+  },
+  {
+    "name": "Tassyr",
+    "de": "Händler aus Kaylabess, Beiname der Kurze",
+    "en": "Merchant from Kaylabess, nickname the Short "
+  },
+  {
+    "name": "Teylan",
+    "de": "Halbelfe auf Iluin",
+    "en": "Half-elf at Iliun"
+  },
+  {
+    "name": "Thonash Illiad",
+    "de": "Der Sänger, ehemals Schüler Weegas",
+    "en": ""
+  },
+  {
+    "name": "Tirnaley",
+    "de": "Waldelf, Vater von Ladoke",
+    "en": "Called the Bard, former Disciple of Weega"
+  },
+  {
+    "name": "Toniel",
+    "de": "Vayas Sohn",
+    "en": "Vaya's son"
+  },
+  {
+    "name": "Torristan",
+    "de": "Manaro von K’Landens Neffe",
+    "en": "Manaro of K'Landen's nephew"
+  },
+  {
+    "name": "Tosha",
+    "de": "Wüstenmoris, Mutter von Ladoke",
+    "en": "Desert moris, mother of Ladoke"
+  },
+  {
+    "name": "Triovan",
+    "de": "Meister der Kunst der Klingen auf Klysions Drittem Hof",
+    "en": "Master of blades on Klysion's Third Court"
+  },
+  {
+    "name": "Tyrel",
+    "de": "Gaukler am südlichen Râshko",
+    "en": "Knife juggler at the Southern Râshko"
+  },
+  {
+    "name": "Uril",
+    "de": "Reisender in Maraken, jüngerer Bruder von Melya",
+    "en": "Traveler in Maraken, younger brother of Melya"
+  },
+  {
+    "name": "Ustrich",
+    "de": "Zwerg, verlor bei Baschi von Julissa seinen Arm wegen eines Streites über Aquarate",
+    "en": "Dwarf, lost his arm to Bashi of Julissa because of a dispute over aquarates"
+  },
+  {
+    "name": "Vaya",
+    "de": "Tochter von Dareélle und Guftus",
+    "en": "Daughter of Dareélle and Guftus"
+  },
+  {
+    "name": "Veddi Rilliams",
+    "de": "Berühmter Sänger",
+    "en": "Famous bard"
+  },
+  {
+    "name": "Weega",
+    "de": "Eine der Schwestern",
+    "en": "One of the Sisters"
+  },
+  {
+    "name": "Xodu",
+    "de": "Häuptling der Jäger",
+    "en": "Chief of the hunters"
+  },
+  {
+    "name": "Yurec",
+    "de": "Wache aus Bel’lay",
+    "en": "Guard from Bel'lay"
+  },
+  {
+    "name": "Zalet",
+    "de": "Junger Sänger",
+    "en": "Young bard"
+  },
+  {
+    "name": "Zarza",
+    "de": "Reisende in Maraken, Melyas Mutter und Hessings Frau",
+    "en": "Travelers in Maraken, Melya's mother and Hessing's Wife"
+  },
+  {
+    "name": "Zirrys",
+    "de": "Zauberer, Herr von Zirrys’ Land",
+    "en": "Mage, lord of Zirrys' Land"
       }
     ]
   }

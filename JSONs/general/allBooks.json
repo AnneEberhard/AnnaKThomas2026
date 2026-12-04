@@ -253,17 +253,29 @@
               "Jann Deren ist dreizehn Jahre alt, als er bei einem Brand seine gesamte Familie verliert. Um den Erinnerungen zu entkommen, hängt er sich an die Fersen seiner Retterin, der Halbelfe Acanà von Anabellánien. Acanà nimmt ihn nur widerwillig mit, denn sie wird von einem ganz persönlichen Ziel getrieben, von dem sie sich nicht abbringen lassen will. In ihr steckt mehr, als man auf den ersten Blick vermutet – und Jann wird dies bald herausfinden."
             ]
           },
-          "en": {
-            "title": "Elven Way",
+          "en": [{
+            "title": "Elven Way - The First Part of the Way",
             "seriesTitle": "The Bards of Thurán",
-            "imageURL": "/assets/img/covers/elfenweg.jpg",
-            "externalLink": "https://amzn.eu/d/3fNK4Qe",
-            "externalLink2": "https://shop.tredition.com/booktitle/Elfenweg/W-167-581-096",
+            "imageURL": "/assets/img/covers/elvenWay1.jpg",
+            "externalLink": "",
+            "externalLink2": "",
             "paragraphs": [
-              "Thurán is a medieval world full of strange creatures and magic. It is under the care of the sisters Weega and Cassiopeia, who only intervene in the fate of their wards in certain ways. In order to survive on Thurán, you sometimes have to resort to unusual means.",
-              "Jann Deren is thirteen years old when he loses his entire family in a fire. To escape the memories, he follows in the footsteps of his saviour, the half-elf Acanà of Anabellánia. Acanà is reluctant to take him with her, as she is driven by a very personal goal from which she refuses to be dissuaded. There is more to her than meets the eye - and Jann will soon find out."
+              "Thurán is a medieval world full of strange creatures and magic. It is under the care of the Sisters Weega and Cassiopeia, who, however, only intervene in the fate of their charges in certain ways. In order to survive on Thurán, one must sometimes resort to unusual means.",
+              "Jann Deren is thirteen years old when he loses his entire family in a fire. To escape the memories, he follows his rescuer, the half-elf Acanà of Anabellánia. Acanà takes him only reluctantly along, for she is driven by a very specific goal from which she will not be dissuaded. There is more to her than meets the eye – and Jann will soon find out."
             ]
-          }
+          },
+          {
+            "title": "Elven Way - The Second Part of the Way",
+            "seriesTitle": "The Bards of Thurán",
+            "imageURL": "/assets/img/covers/placeholder.jpg",
+            "externalLink": "",
+            "externalLink2": "",
+            "paragraphs": [
+              "Jann and Acanà now know what they are searching for - but that does not make their search easier. In addition, the bounty hunt-ers are still on their heels, threatening not only Acanà's quest, but their very lives. And last but not least - Jann is growing up and starting to question Acanà's lead.",
+              "But her will is unbroken, and once Jann begins to understand her reasons why – what Derjam saw and wanted to protect so much – he puts his dreams on the backburner and all his energy into taking her home.",
+              "No matter what he has to sacrifice in order to reach the goal."
+            ]
+          }]
         }
       },
       {
@@ -283,17 +295,29 @@
               ""
             ]
           },
-          "en": {
-            "title": "Swamp Magic",
+          "en": [{
+            "title": "Swamp Magic - The First Half of the Magic",
             "seriesTitle": "The Bards of Thurán",
-            "imageURL": "/assets/img/covers/sumpfzauber.jpg",
-            "externalLink": "https://amzn.eu/d/e9XLrpG",
-            "externalLink2": "https://shop.tredition.com/booktitle/Sumpfzauber/W-752-942-696",
+            "imageURL": "/assets/img/covers/placeholder.jpg",
+            "externalLink": "",
+            "externalLink2": "",
             "paragraphs": [
-              "Anabellánia is freed, and Acanà has found a way to unite their tasks with Jann's help. Everything could be all right - but then Jann is kidnapped. A new mission awaits him: this time he is to escort the swamp witch Irionne across Thurán to rescue her missing sister Ayrelie. Jann and Acanà had unwittingly facilitated the abduction when they retrieved the Copper Star. Ayrelie was thus deprived of her protection - and now her secrets could jeopardise the whole of Thurán in the wrong hands...",
+              "Anabellánia is freed, and Acanà, with Jann's help, has found a way to unite their tasks. Everything could be fine – but then Jann is kidnapped. A new mission awaits him: this time he is to escort the swamp witch Irionne across Thurán to rescue her missing sister Ayrelie. Jann and Acanà had unwittingly facilitated the kidnapping when they recovered the Copper Star. Ayrelie was thus deprived of her protection – and now, in the wrong hands, her secrets could endanger all of Thurán…",
               ""
             ]
-          }
+          },
+          {
+            "title": "Swamp Magic - The Second Half of the Magic",
+            "seriesTitle": "The Bards of Thurán",
+            "imageURL": "/assets/img/covers/placeholder.jpg",
+            "externalLink": "",
+            "externalLink2": "",
+            "paragraphs": [
+              "Jann and Irionne are still searching for her abducted sister Ayrelie. By now, the end of their journey appears to be clear: They have to cross the desert to Rovadán – the home of Anabellánia’s former usurper Keito. Jann cannot be discovered at the court of the Three of Rovadán, but that is the least of his many problems.",
+              "Not only his past threatens them; Irionne’s does as well. Thus, when several friends catch up to them and offer their support, he should be delighted.",
+              "But Jann is reluctant to lead – after all, he’s barely twenty and hates when people stare at him…"
+            ]
+          }]
         }
       },
       {
@@ -313,17 +337,29 @@
               ""
             ]
           },
-          "en": {
-            "title": "World Struggle",
+          "en": [{
+            "title": "World Struggle - The First Book of the Struggle",
             "seriesTitle": "The Bards of Thurán",
-            "imageURL": "/assets/img/covers/weltenringen.jpg",
-            "externalLink": "https://amzn.eu/d/inQbcmE",
-            "externalLink2": "https://shop.tredition.com/booktitle/Weltenringen/W-161-861-784",
+            "imageURL": "/assets/img/covers/placeholder.jpg",
+            "externalLink": "",
+            "externalLink2": "",
             "paragraphs": [
-              "After Jann's return to Acanà, they realise that Thurán is facing a dangerous threat that must be fought by any means necessary. In order to buy a necessary alliance, however, Jann must first make the greatest sacrifice himself. Years later, his children Nycas and Mia set out to get him back, setting in motion a new chain of events that lead to the most dangerous venture yet. It takes an unusual move to find out more about the enemy: Jann and Nycas switch worlds...",
-              ""
+              "After Jann's return to Acanà, they now know Thurán faces a dangerous threat they must fight with all means. In order to buy a necessary alliance, however, Jann first has to make the greatest sacrifice. ",
+              "Years later, his children Nycas and Mia set out with the goal of bringing him back, setting in motion a new chain of events that lead to the most dangerous venture yet. "
             ]
-          }
+          },
+          {
+            "title": "World Struggle - The Second Book of the Struggle",
+            "seriesTitle": "The Bards of Thurán",
+            "imageURL": "/assets/img/covers/placeholder.jpg",
+            "externalLink": "",
+            "externalLink2": "",
+            "paragraphs": [
+              "Nycas and Mia succeeded in their endeavor to bring Jann whom, albeit Nycas never anticipated the price his sister was willing to pay. Mia is still lost, the threat is looming closer – and Jann and Nycas undertook an unusual step to learn more about the enemy: They switched worlds.",
+              "But is this world even the right one? And how to deal with a modern city that houses threats completely unknown to pre-industrial fighters?",
+              "It is quite good that Jann is not only famous for his loyalty, but also for his stubbornness."
+            ]
+          }]
         }
       },
       {

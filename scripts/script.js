@@ -217,14 +217,15 @@ function renderBookSite(genre, id, seriesExists) {
     console.log(`Unknown book: ${id}`);
     return;
   }
-  if (setLanguage == "en" && id == "elves") {
+  if (setLanguage == "en" && (id == "elves" || id == "bards")) {
     renderSeriesInSeries(data, `${id}Bottom`);
-  } else {
+  } 
+  else {
     renderBookDetails(data, `${id}Bottom`);
   }
   renderBookSiteTop(id);
   renderBackground(id);
-  if (id != "bards") {
+  if (id != "") {
     renderPersonage(id);
   }
   renderSourcesSite(id);

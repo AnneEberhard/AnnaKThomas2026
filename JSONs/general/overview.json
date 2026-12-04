@@ -7,7 +7,7 @@
       {
         "bookId": "bards",
         "internalLink": "/booksites/bards-of-thuran.html",
-        "translationExists": "false",
+        "translationExists": "true",
         "languages": {
           "de": "Die Sänger von Thurán Trilogie",
           "en": "Bards of Thurán Trilogie"

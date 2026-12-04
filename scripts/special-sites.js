@@ -195,7 +195,7 @@ function renderSourcesSite(bookId) {
   const booksWithGlossaries = ["odyssey", "masks", "counts"];
   const booksWithSources = ["odyssey", "masks", "alster", "mind"];
   const booksWithSpecialSource = ["children", "counts"];
-  const booksWithSpecialGlossary = ["time"];
+  const booksWithSpecialGlossary = ["time", "bards"];
   const booksWithMapsAndSources = ["frida"];
   const booksWithMapsLinks = ["counts"];
   if (booksWithGlossaries.includes(bookId)) {

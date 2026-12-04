@@ -1,0 +1,372 @@
+[
+  {
+    "name": {
+      "de": "Acha’dor",
+      "en": "Acha’dor"
+    },
+    "description": {
+      "de": "Magischer Stein, verleiht große musikalische Fähigkeiten, macht aber auch abhängig",
+      "en": "Magical stone, gives great musical abilities, but also addictive"
+    }
+  },
+  {
+    "name": {
+      "de": "Aquarat",
+      "en": "Aquarate"
+    },
+    "description": {
+      "de": "Magisches Kunstwerk zum Finden von Wasser, von Zwergen geschmiedet",
+      "en": "Magic artwork for finding water, forged by dwarves"
+    }
+  },
+  {
+    "name": {
+      "de": "Brennendes Feuer",
+      "en": "Burning fire "
+    },
+    "description": {
+      "de": "Waffe",
+      "en": "Weapon"
+    }
+  },
+  {
+    "name": {
+      "de": "Degenstrauch",
+      "en": "Rapier shrub"
+    },
+    "description": {
+      "de": "Pflanze, giftig",
+      "en": "Plant, poisonous"
+    }
+  },
+  {
+    "name": {
+      "de": "Delphikéel",
+      "en": "Delphikéel"
+    },
+    "description": {
+      "de": "Zeigt den richtigen Weg an, warnt vor Gefahr",
+      "en": "Indicates the right way, warns of danger"
+    }
+  },
+  {
+    "name": {
+      "de": "Dünenkranz",
+      "en": "Dune Wreath"
+    },
+    "description": {
+      "de": "Giftiges Insekt, sehr schmerzhaft, etwa eine Stunde nach Stich, sobald die Taubheit nachlässt",
+      "en": "Venomous insect, very painful, about an hour after the sting, once the numbness subsides."
+    }
+  },
+  {
+    "name": {
+      "de": "Eisdistel",
+      "en": "Ice thistle"
+    },
+    "description": {
+      "de": "Pflanze",
+      "en": "Plant"
+    }
+  },
+  {
+    "name": {
+      "de": "Eisenkessel",
+      "en": "Iron kettle"
+    },
+    "description": {
+      "de": "Pflanze",
+      "en": "Plant"
+    }
+  },
+  {
+    "name": {
+      "de": "Erdrunken",
+      "en": "Ground runks"
+    },
+    "description": {
+      "de": "Eine Art Kartoffeln",
+      "en": "A kind of potatoe"
+    }
+  },
+  {
+    "name": {
+      "de": "Feuermolch",
+      "en": "Fire newt"
+    },
+    "description": {
+      "de": "Seltenes Tier in den Sümpfen",
+      "en": "Rare animal in the swamps"
+    }
+  },
+  {
+    "name": {
+      "de": "Flammenzauber",
+      "en": "Flame magic"
+    },
+    "description": {
+      "de": "Kommunikation mittels Feuer",
+      "en": "Communication by means of fire"
+    }
+  },
+  {
+    "name": {
+      "de": "Flussvieh",
+      "en": "River fowl"
+    },
+    "description": {
+      "de": "Jans Hasenhuhn, essbar",
+      "en": "Jann's hare hen, edible"
+    }
+  },
+  {
+    "name": {
+      "de": "Hajun",
+      "en": "Hajun"
+    },
+    "description": {
+      "de": "Eine Art Bumerang",
+      "en": "A kind of boomerang"
+    }
+  },
+  {
+    "name": {
+      "de": "Hallrosen",
+      "en": "Hall rose"
+    },
+    "description": {
+      "de": "Pflanze im Norden (Raja)",
+      "en": "Plant in the north (Raja)"
+    }
+  },
+  {
+    "name": {
+      "de": "Hornspitze",
+      "en": "Horn tip"
+    },
+    "description": {
+      "de": "Pflanze, würzige Blätter, zum Kochen geeignet; hornartige rote Blüten und kleine spitze, hellgrüne Blätter",
+      "en": "plant, spicy leaves, suitable for cooking; horn-like red flowers and small pointed, light green leaves"
+    }
+  },
+  {
+    "name": {
+      "de": "Julitt",
+      "en": "Julitt"
+    },
+    "description": {
+      "de": "Magisches Metall",
+      "en": "Magical metall"
+    }
+  },
+  {
+    "name": {
+      "de": "Karlsbeeren",
+      "en": "Carlsberries"
+    },
+    "description": {
+      "de": "Pflanze, essbar",
+      "en": "Edidle plant"
+    }
+  },
+  {
+    "name": {
+      "de": "Kemalare",
+      "en": "Kemalars"
+    },
+    "description": {
+      "de": "Wüstenreittiere, ähnlich dem Dromedar, aber ohne Höcker, langer peitschender Schwanz",
+      "en": "Desert riding animals, similar to the dromedary, but without humps, long whipping tail"
+    }
+  },
+  {
+    "name": {
+      "de": "Krautwurz",
+      "en": "Weedwort"
+    },
+    "description": {
+      "de": "Blutstillende Pflanze in Anabellánien",
+      "en": "Hemostatic plant in Anabellánia"
+    }
+  },
+  {
+    "name": {
+      "de": "Kronenkraut",
+      "en": "Crownwort"
+    },
+    "description": {
+      "de": "Pflanze, kronenartige kleine Blüten, hilft gegen Verspannungen",
+      "en": "plant, crown-like small flowers, helps against tension"
+    }
+  },
+  {
+    "name": {
+      "de": "La Sija di Nokisa",
+      "en": "La Sija di Nokisa"
+    },
+    "description": {
+      "de": "Die Schülerin Weegas",
+      "en": "The Disciple of Weega"
+    }
+  },
+  {
+    "name": {
+      "de": "Laita",
+      "en": "Laita"
+    },
+    "description": {
+      "de": "Saiteninstrument",
+      "en": "String instrument"
+    }
+  },
+  {
+    "name": {
+      "de": "Lilie von Weiden",
+      "en": "Lily of Willow "
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Purpurfinger",
+      "en": "Purple Finger"
+    },
+    "description": {
+      "de": "Pflanze, giftig, wenn sie die Haut berührt; lange, purpurfarbene Blätter mit schwarzen Punkten",
+      "en": "Plant, poisonous if it touches the skin; long, purple leaves with black spots"
+    }
+  },
+  {
+    "name": {
+      "de": "Rauúm",
+      "en": "Rauúm"
+    },
+    "description": {
+      "de": "Alkoholisches Getränk",
+      "en": "Alcoholi beverage"
+    }
+  },
+  {
+    "name": {
+      "de": "Rose Cupelasses",
+      "en": "Rose Cupelasses"
+    },
+    "description": {
+      "de": "Schmuckstück, von Gülyen geschmiedet",
+      "en": "Jewel forged by Gülyen"
+    }
+  },
+  {
+    "name": {
+      "de": "Rosenstock von Kasmian",
+      "en": "Rosebush of Casmian"
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Rotes Boot",
+      "en": "Red boat "
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Rotpunktkranz",
+      "en": "Red dot wreath"
+    },
+    "description": {
+      "de": "Tödliches Insekt",
+      "en": "Deadly insect"
+    }
+  },
+  {
+    "name": {
+      "de": "Sandrosen",
+      "en": "Sand roses"
+    },
+    "description": {
+      "de": "Pflanze im Süden",
+      "en": "Southern Plant"
+    }
+  },
+  {
+    "name": {
+      "de": "Schweinemolch",
+      "en": "Pig Newt"
+    },
+    "description": {
+      "de": "Landläufiges Tier",
+      "en": "Common animal"
+    }
+  },
+  {
+    "name": {
+      "de": "Schwingenklamme",
+      "en": "Swinging clamp"
+    },
+    "description": {
+      "de": "Gegenstand in Ekis Geschäft",
+      "en": "Item in Eki's store"
+    }
+  },
+  {
+    "name": {
+      "de": "Spiegel der Hexe B’linda",
+      "en": "Mirror of the witch B'linda "
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Sternengelb",
+      "en": "Star yellow"
+    },
+    "description": {
+      "de": "Pflanze, zum Teekochen geeignet; gelbe sternartige Blüten und zackige Blätter mit dicken Kanten",
+      "en": "Suitable not only for tea, but also for seasoning trout, yellow star-like flowers and jagged leaves with thick edges"
+    }
+  },
+  {
+    "name": {
+      "de": "Talisman vom Meer",
+      "en": "Talisman from the Sea "
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Träne der Merisamir",
+      "en": "Tear of Merisamir "
+    },
+    "description": {
+      "de": "Magischer Gegenstand",
+      "en": "Magical item"
+    }
+  },
+  {
+    "name": {
+      "de": "Verfallzauber",
+      "en": "Decay spell"
+    },
+    "description": {
+      "de": "Tödliche Waffe, sorgt für rasche Alterung bis zum Tod",
+      "en": "Lethal weapon, ensures rapid aging to death"
+    }
+  }
+]
