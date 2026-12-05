@@ -10,22 +10,22 @@
     "id": "bards",
     "bonusLinks": [
       {
-        "url": "/bonus-chapters/bonus-elven-way.html",
+        "url": "/bonus-chapters/bards-bonus-elven-way.html",
         "de": "Bonuskapitel Elfenweg",
         "en": "bonus chapter Elven Way"
       },
       {
-        "url": "/bonus-chapters/bonus-elven-swamp.html",
+        "url": "/bonus-chapters/bards-bonus-elven-swamp.html",
         "de": "Bonuskapitel Elfenweg - Sumpfzauber",
         "en": "bonus chapter Eleven Way - Swamp Magic"
       },
       {
-        "url": "/bonus-chapters/bonus-world-irionne.html",
+        "url": "/bonus-chapters/bards-bonus-world-irionne.html",
         "de": "Bonuskapitel Weltenringen: Irionne und Niturio",
         "en": "bonus chapter World Struggle - Irionne and Niturio"
       },
       {
-        "url": "/bonus-chapters/bonus-world-syl.html",
+        "url": "/bonus-chapters/bards-bonus-world-syl.html",
         "de": "Bonuskapitel Weltenringen: Syl und Nycas",
         "en": "bonus chapter World Struggle - Syl and Nycas"
       }

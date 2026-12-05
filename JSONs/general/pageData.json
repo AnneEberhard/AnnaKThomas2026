@@ -185,6 +185,38 @@
         "masks",
         "susanna"
       ]
+    },
+    {
+      "path": "/bonus-chapters/bards-bonus-elven-swamp.html",
+      "params": [
+        "fantasy",
+        "bards",
+        "elven-swamp"
+      ]
+    },
+    {
+      "path": "/bonus-chapters/bards-bonus-elvenway.html",
+      "params": [
+        "fantasy",
+        "bards",
+        "elvenway"
+      ]
+    },
+    {
+      "path": "/bonus-chapters/bards-bonus-irionne.html",
+      "params": [
+        "fantasy",
+        "bards",
+        "irionne"
+      ]
+    },
+    {
+      "path": "/bonus-chapters/bards-bonus-syl.html",
+      "params": [
+        "fantasy",
+        "bards",
+        "syl"
+      ]
     }
   ]
 }
