@@ -19,6 +19,9 @@
             "subtitle": "",
             "links": [
                 {
+                "text": "Das Neuste zuerst!",
+                "url": "#new"
+              },{
                 "text": "Der Überblick über meine Bücher",
                 "url": "#overview"
               },{
@@ -58,6 +61,9 @@
             "subtitle": "",
             "links": [
               {
+                "text": "The newest stuff first!",
+                "url": "#new"
+              },{
                 "text": "The overview of my books",
                 "url": "#overview"
               },{
@@ -75,6 +81,59 @@
               },{
                 "text": "Some things about buying my books",
                 "url": "#buy"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },  {
+    "siteId": "new",
+    "translationExists": "true",
+    "languages": {
+      "de": {
+        "title": "Das Neueste zuerst!",
+        "paragraphs": [
+       "Was ist neu - die Übersetzung der Sänder von Thurám ist fast vollendet! Emily zeichnet bereits die Cover-Bilder, und mein Plan ist es, sie nach und nach zu veröffentlichen.",
+       "Aufgrund der Länge sind die Bücher jeweils in zwei Teile gesplittet, aber natürlich werde ich Teil 1 und 2 des jeweiligen Buches zeitgleich herausbringen, damit niemand in der Luft hängen gelassen wird.",
+       "Im Zuge dessen habe ich natürlich auf die Webseite aktualisiert und allen Content jetzt auch auf Englisch hochgeladen (War gar nicht so schlimm, ich liebe meine Webseitenstruktur :-).)",
+       "Wollt ihr es sehen? Hier ist der Link zu den Sängern:"
+        ],
+        "sections": [
+          {
+            "paragraphs": [
+              "",
+              ""
+            ],
+            "subtitle": "",
+            "links": [
+                {
+                "text": "Die Sänger von Thurán",
+                "url": "/booksites/bards-of-thuran.html"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "title": "The newest stuff!",
+        "paragraphs": [
+       "Was ist neu - die Übersetzung der Sänder von Thurám ist fast vollendet! Emily zeichnet bereits die Cover-Bilder, und mein Plan ist es, sie nach und nach zu veröffentlichen.",
+       "Aufgrund der Länge sind die Bücher jeweils in zwei Teile gesplittet, aber natürlich werde ich Teil 1 und 2 des jeweiligen Buches zeitgleich herausbringen, damit niemand in der Luft hängen gelassen wird.",
+       "Im Zuge dessen habe ich natürlich auf die Webseite aktualisiert und allen Content jetzt auch auf Englisch hochgeladen (War gar nicht so schlimm, ich liebe meine Webseitenstruktur :-).)",
+       "Wollt ihr es sehen? Hier ist der Link zu den Sängern:"
+        ],
+        "sections": [
+          {
+            "paragraphs": [
+              "",
+              ""
+            ],
+            "subtitle": "",
+            "links": [
+              {
+                "text": "The Bards Thurán",
+                "url": "/booksites/bards-of-thuran.html"
               }
             ]
           }

@@ -6,7 +6,8 @@
  */
 function renderHomePage() {
   renderMainSite("home");
-  renderHomeOverview();
+  renderMainSite("new");
+  renderBookOverview();
   renderAboutMe("about");
   renderMainSite("fantasy");
   renderMainSite("historical");
@@ -17,9 +18,9 @@ function renderHomePage() {
 /**
  * initializes rendering of home page overview part (bottom)
  */
-function renderHomeOverview() {
-  let homeBottom = document.getElementById("homeBottom");
-  homeBottom.innerHTML = templateOverview();
+function renderBookOverview() {
+  let bookOverview = document.getElementById("bookOverview");
+  bookOverview.innerHTML = templateOverview();
   fillOverviewColumns();
 }
 
