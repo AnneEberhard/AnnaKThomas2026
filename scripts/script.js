@@ -96,7 +96,7 @@ function templateAboutMeHead() {
  * uses global variable aboutMe (fetched by loadGeneralData)
  */
 function templateAboutMeText() {
-  templateHTML ="";
+  templateHTML = "";
   for (let paragraph of aboutMe[setLanguage].paragraphs) {
     templateHTML += `<p>${paragraph}</p>`;
   }
@@ -220,8 +220,7 @@ function renderBookSite(genre, id, seriesExists) {
   }
   if (setLanguage == "en" && (id == "elves" || id == "bards")) {
     renderSeriesInSeries(data, `${id}Bottom`);
-  } 
-  else {
+  } else {
     renderBookDetails(data, `${id}Bottom`);
   }
   renderBookSiteTop(id);
@@ -320,7 +319,6 @@ function renderBookSiteTop(siteId) {
   }
 }
 
-
 /**
  * generates the site title/header
  * @param {string} title - id of book / series and thus the site
@@ -368,32 +366,31 @@ function getTranslationStatusText(translationExists, setLanguage) {
 }
 
 /**
- * renders the in text teranslation buttons 
+ * renders the in text teranslation buttons
  * bold is based on global variable setlanguage
  * @param {boolean} translationExists - info of book out of json topsites
  */
 function renderButtonsLanguage(translationExists) {
   let template = "";
-if (!translationExists){
-  return template
-}
-if (setLanguage =="de") {
-  template = `
+  if (!translationExists) {
+    return template;
+  }
+  if (setLanguage == "de") {
+    template = `
     <div id="languageSelectioninText"> Hier klicken zum Wechsel zwischen 
       <a id="de" class="navLink" onclick="german()"><b>Deutsch</b></a> |
       <a id="en" class="navLink" onclick="english()">English</a><br><br>
-    </div>`
-} else {
-  template = `
+    </div>`;
+  } else {
+    template = `
     <div id="languageSelectioninText"> Click here to switch between 
       <a id="de" class="navLink" onclick="german()">Deutsch</a> |
       <a id="de" class="navLink" onclick="german()"><b>English</b></a>
       <br><br>
-    </div>`
+    </div>`;
+  }
+  return template;
 }
-return template;
-}
-
 
 /**
  * generates the upper navigation of the site, leading to subsites
@@ -463,29 +460,21 @@ function generateBookDetailsTemplate(book, bookId) {
   let paragraphsHTML = book.paragraphs
     .map((paragraph) => `<p>${paragraph}</p>`)
     .join("");
+  const firstLinkHTML = book.externalLink
+    ? `<a target="_blank" rel="noopener noreferrer" class="amazonLink" href="${book.externalLink}">${setLanguage === "de" ? "Link zu Amazon" : "Link to Amazon"}</a>`
+    : `<span style="color: red;">Coming soon</span>`;
   const secondLinkHTML = book.externalLink2
     ? `<a target="_blank" rel="noopener noreferrer" class="amazonLink" href="${book.externalLink2}">${setLanguage === "de" ? "Link zu anderen Händlern" : "Link to other shops"}</a>`
     : "";
-  if (setLanguage === "de") {
-    return `<div class="bookContainer" id="${bookId}">
+
+  return `<div class="bookContainer" id="${bookId}">
       <img class="cover" src="${book.imageURL}" alt="">
       <div class="bookContainerText">
         <h3>${book.title}</h3> 
         ${paragraphsHTML}
-        <a target="_blank" rel="noopener noreferrer" class="amazonLink" href="${book.externalLink}">Link zu Amazon</a>
+        ${firstLinkHTML}
          ${secondLinkHTML}
         </div>
-    </div>`;
-  } else {
-    return `<div class="bookContainer">
-      <img class="cover" src="${book.imageURL}" alt="">
-      <div class="bookContainerText">
-        <h3>${book.title}</h3> 
-        ${paragraphsHTML}
-        <a target="_blank" rel="noopener noreferrer" class="amazonLink" href="${book.externalLink}">Link to Amazon</a>
-         ${secondLinkHTML}
-      </div>
-    </div>`;
-  }
-  return;
+    </div>
+       <div class="dividerSmall"></div>`;
 }
