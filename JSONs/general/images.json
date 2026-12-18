@@ -32,8 +32,12 @@
             "/assets/img/covers/Lucie8.jpg",
             "/assets/img/covers/Lucie9.jpg"
         ],
-        "linksDE": ["/booksites/of-elves-and-wolves.html"],
-        "linksEN": ["/booksites/of-elves-and-wolves.html"]
+        "linksDE": [
+            "/booksites/of-elves-and-wolves.html"
+        ],
+        "linksEN": [
+            "/booksites/of-elves-and-wolves.html"
+        ]
     },
     {
         "id": "bards",
@@ -42,9 +46,18 @@
             "/assets/img/covers/sumpfzauber.jpg",
             "/assets/img/covers/weltenringen.jpg"
         ],
-        "imagesEN": ["/assets/img/covers/elvenWay1.jpg"],
-        "linksDE": ["/booksites/bards-of-thuran.html"],
-        "linksEN": ["/booksites/bards-of-thuran.html"]
+        "imagesEN": [
+            "/assets/img/covers/elvenWay1.jpg",
+            "/assets/img/covers/elvenWay2.jpg",
+            "/assets/img/covers/swampMagic1.jpg",
+            "/assets/img/covers/swampMagic2.jpg"
+        ],
+        "linksDE": [
+            "/booksites/bards-of-thuran.html"
+        ],
+        "linksEN": [
+            "/booksites/bards-of-thuran.html"
+        ]
     },
     {
         "id": "time",
@@ -54,8 +67,12 @@
         "imagesEN": [
             "/assets/img/covers/timeCurves.jpg"
         ],
-        "linksDE": ["/booksites/time-curves.html"],
-        "linksEN": ["/booksites/time-curves.html"]
+        "linksDE": [
+            "/booksites/time-curves.html"
+        ],
+        "linksEN": [
+            "/booksites/time-curves.html"
+        ]
     },
     {
         "id": "odyssey",
@@ -65,8 +82,12 @@
         "imagesEN": [
             "/assets/img/covers/odyssey.jpg"
         ],
-        "linksDE": ["/booksites/odyssey.html"],
-        "linksEN": ["/booksites/odyssey.html"]
+        "linksDE": [
+            "/booksites/odyssey.html"
+        ],
+        "linksEN": [
+            "/booksites/odyssey.html"
+        ]
     },
     {
         "id": "mask",
@@ -76,8 +97,12 @@
         "imagesEN": [
             "/assets/img/covers/the-masks-of-florence.jpg"
         ],
-        "linksDE": ["/booksites/masks-of-florence.html"],
-        "linksEN": ["/booksites/masks-of-florence.html"]
+        "linksDE": [
+            "/booksites/masks-of-florence.html"
+        ],
+        "linksEN": [
+            "/booksites/masks-of-florence.html"
+        ]
     },
     {
         "id": "alster",
@@ -87,8 +112,12 @@
         "imagesEN": [
             "/assets/img/covers/alsterdiamonds.jpg"
         ],
-        "linksDE": ["/booksites/alster-diamonds.html"],
-        "linksEN": ["/booksites/alster-diamonds.html"]
+        "linksDE": [
+            "/booksites/alster-diamonds.html"
+        ],
+        "linksEN": [
+            "/booksites/alster-diamonds.html"
+        ]
     },
     {
         "id": "mind",
@@ -98,8 +127,12 @@
         "imagesEN": [
             "/assets/img/covers/the-mind-on-fire.jpg"
         ],
-        "linksDE": ["/booksites/mind-on-fire.html"],
-        "linksEN": ["/booksites/mind-on-fire.html"]
+        "linksDE": [
+            "/booksites/mind-on-fire.html"
+        ],
+        "linksEN": [
+            "/booksites/mind-on-fire.html"
+        ]
     },
     {
         "id": "count",
@@ -109,15 +142,27 @@
         "imagesEN": [
             "/assets/img/covers/the-counts-servant.jpg"
         ],
-        "linksDE": ["/booksites/counts-servant.html"],
-        "linksEN": ["/booksites/counts-servant.html"]
+        "linksDE": [
+            "/booksites/counts-servant.html"
+        ],
+        "linksEN": [
+            "/booksites/counts-servant.html"
+        ]
     },
     {
         "id": "frida",
-        "imagesDE": [ "/assets/img/covers/fridaVonHameln.jpg"],
-        "imagesEN": ["/assets/img/covers/fridaOfHamelin.jpg"],
-        "linksDE": ["/booksites/frida.html"],
-        "linksEN": ["/booksites/frida.html"]
+        "imagesDE": [
+            "/assets/img/covers/fridaVonHameln.jpg"
+        ],
+        "imagesEN": [
+            "/assets/img/covers/fridaOfHamelin.jpg"
+        ],
+        "linksDE": [
+            "/booksites/frida.html"
+        ],
+        "linksEN": [
+            "/booksites/frida.html"
+        ]
     },
     {
         "id": "life",
@@ -127,8 +172,12 @@
         "imagesEN": [
             "/assets/img/covers/lifestages.jpg"
         ],
-        "linksDE": ["/booksites/novellas.html"],
-        "linksEN": ["/booksites/novellas.html"]
+        "linksDE": [
+            "/booksites/novellas.html"
+        ],
+        "linksEN": [
+            "/booksites/novellas.html"
+        ]
     },
     {
         "id": "dance",
@@ -138,7 +187,11 @@
         "imagesEN": [
             "/assets/img/covers/dance-the-wind.jpg"
         ],
-        "linksDE": ["/booksites/novellas.html"],
-        "linksEN": ["/booksites/novellas.html"]
+        "linksDE": [
+            "/booksites/novellas.html"
+        ],
+        "linksEN": [
+            "/booksites/novellas.html"
+        ]
     }
 ]

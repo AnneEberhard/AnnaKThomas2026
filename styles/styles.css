@@ -205,6 +205,10 @@ tr:last-child {
   justify-content: space-around;
 }
 
+.map {
+  max-width: 100%;
+}
+
 .profilePicContainer {
   display: flex;
   flex-direction: column;
