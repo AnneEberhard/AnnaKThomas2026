@@ -18,29 +18,34 @@
             ],
             "subtitle": "",
             "links": [
-                {
+              {
                 "text": "Das Neuste zuerst!",
                 "url": "#new"
-              },{
+              },
+              {
                 "text": "Der Überblick über meine Bücher",
                 "url": "#overview"
-              },{
+              },
+              {
                 "text": "Ein paar Dinge über mich",
                 "url": "#about"
-              },{
+              },
+              {
                 "text": "Ein paar Dinge über mich und Fantasy",
                 "url": "#fantasy"
-              },{
+              },
+              {
                 "text": "Ein paar Dinge über mich und Geschichte",
                 "url": "#historical"
-              },{
+              },
+              {
                 "text": "Ein paar Dinge über mich und Novellen",
                 "url": "#novellas"
-              },{
+              },
+              {
                 "text": "Ein paar Dinge darüber, wo meine Bücher zu kaufen sind",
                 "url": "#buy"
               }
-              
             ]
           }
         ]
@@ -50,7 +55,7 @@
         "paragraphs": [
           "I've been writing stories for decades, but in 2017 I ventured out into the world and started publishing books online. Since I've written and built so much around it, and still have so much planned, the idea for this website was born to give a little more info, a little more to share - and maybe a little more to hear ...",
           "I write in German, but in some case, English translations of my works are available. Whenever this is the case, you'll find English texts as well. You can switch between the langues by using the buttons on the top of the site.",
-          "The Following is to be found here:"
+          "The following is to be found here:"
         ],
         "sections": [
           {
@@ -63,22 +68,28 @@
               {
                 "text": "The newest stuff first!",
                 "url": "#new"
-              },{
+              },
+              {
                 "text": "The overview of my books",
                 "url": "#overview"
-              },{
+              },
+              {
                 "text": "Some things about me",
                 "url": "#about"
-              },{
-                "text": "Some things about my and fantasy",
+              },
+              {
+                "text": "Some things about me and fantasy",
                 "url": "#fantasy"
-              },{
-                "text": "Some things about my and history",
+              },
+              {
+                "text": "Some things about me and history",
                 "url": "#history"
-              },{
-                "text": "Some things about my and novellas",
+              },
+              {
+                "text": "Some things about me and novellas",
                 "url": "#novellas"
-              },{
+              },
+              {
                 "text": "Some things about buying my books",
                 "url": "#buy"
               }
@@ -87,41 +98,18 @@
         ]
       }
     }
-  },  {
+  },
+  {
     "siteId": "new",
     "translationExists": "true",
     "languages": {
       "de": {
         "title": "Das Neueste zuerst!",
         "paragraphs": [
-       "Was ist neu - die Übersetzung der Sänder von Thurám ist fast vollendet! Emily zeichnet bereits die Cover-Bilder, und mein Plan ist es, sie nach und nach zu veröffentlichen.",
-       "Aufgrund der Länge sind die Bücher jeweils in zwei Teile gesplittet, aber natürlich werde ich Teil 1 und 2 des jeweiligen Buches zeitgleich herausbringen, damit niemand in der Luft hängen gelassen wird.",
-       "Im Zuge dessen habe ich natürlich auf die Webseite aktualisiert und allen Content jetzt auch auf Englisch hochgeladen (War gar nicht so schlimm, ich liebe meine Webseitenstruktur :-).)",
-       "Wollt ihr es sehen? Hier ist der Link zu den Sängern:"
-        ],
-        "sections": [
-          {
-            "paragraphs": [
-              "",
-              ""
-            ],
-            "subtitle": "",
-            "links": [
-                {
-                "text": "Die Sänger von Thurán",
-                "url": "/booksites/bards-of-thuran.html"
-              }
-            ]
-          }
-        ]
-      },
-      "en": {
-        "title": "The newest stuff!",
-        "paragraphs": [
-       "Was ist neu - die Übersetzung der Sänder von Thurám ist fast vollendet! Emily zeichnet bereits die Cover-Bilder, und mein Plan ist es, sie nach und nach zu veröffentlichen.",
-       "Aufgrund der Länge sind die Bücher jeweils in zwei Teile gesplittet, aber natürlich werde ich Teil 1 und 2 des jeweiligen Buches zeitgleich herausbringen, damit niemand in der Luft hängen gelassen wird.",
-       "Im Zuge dessen habe ich natürlich auf die Webseite aktualisiert und allen Content jetzt auch auf Englisch hochgeladen (War gar nicht so schlimm, ich liebe meine Webseitenstruktur :-).)",
-       "Wollt ihr es sehen? Hier ist der Link zu den Sängern:"
+          "Was ist neu - die Übersetzung der Sänder von Thurán ist fast vollendet! Emily zeichnet bereits die Cover-Bilder, und mein Plan ist es, sie nach und nach zu veröffentlichen.",
+          "Aufgrund der Länge sind die Bücher jeweils in zwei Teile gesplittet, aber natürlich werde ich Teil 1 und 2 des jeweiligen Buches zeitgleich herausbringen, damit niemand in der Luft hängen gelassen wird.",
+          "Im Zuge dessen habe ich natürlich auf die Webseite aktualisiert und allen Content jetzt auch auf Englisch hochgeladen (War gar nicht so schlimm, ich liebe meine Webseitenstruktur :-).)",
+          "Wollt ihr es sehen? Hier ist der Link zu den Sängern:"
         ],
         "sections": [
           {
@@ -132,7 +120,31 @@
             "subtitle": "",
             "links": [
               {
-                "text": "The Bards Thurán",
+                "text": "Die Sänger von Thurán",
+                "url": "/booksites/bards-of-thuran.html"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "title": "The newest stuff!",
+        "paragraphs": [
+          "What's new - the translation of The Bards of Thurán is almost complete! Emily is already drawing the cover art, and my plan is to publish them one by one.",
+          "Due to their length, the books have been split into two parts each, but of course I’ll release parts 1 and 2 of each book at the same time so no one is left hanging.",
+          "As part of that, I updated the website and uploaded all the content in English as well (It wasn't that bad - I do love my website structure :-).)",
+          "Do you want to see it? Here's the link to the bards:"
+        ],
+        "sections": [
+          {
+            "paragraphs": [
+              "",
+              ""
+            ],
+            "subtitle": "",
+            "links": [
+              {
+                "text": "The Bards of Thurán",
                 "url": "/booksites/bards-of-thuran.html"
               }
             ]
@@ -149,9 +161,9 @@
         "title": "Fantasy",
         "paragraphs": [
           "An dem Genre Fantasy fasziniert mich, dass einem keine Grenzen gesetzt sind - außer irgendwann die Grenzen der Logik innerhalb einer Geschichte. Ich habe drei Trilogien geschrieben, davon zwei Urban Fantasy und eine klassische Fantasy.",
-          "Die Von Elfen und Wölfen Trilogie ist ins Englische übersetzt worden und wurde dort zu neun Büchern.",
-          "Auch Die Kinder der Engel Trilogie ist mittlerweile auf Englisch verfügbar.",
-          "In meiner neuesten Geschichte geht es um Zeitreisen - in Kurven der Zeit begegnet man allerdings auch einigen Figuren aus meinen historischen Romanen.",
+          "Die Von Elfen und Wölfen Trilogie ist ins Englische übersetzt worden und wurde dort zu neun Büchern. Auch Trilogie der Kinder der Engel ist mittlerweile auf Englisch verfügbar.",
+          "Die Übersetzung der Sänger von Thurán ist so gut wie vollendet! Aus drei Büchern wurden der Länge wegen sechs, und diese werden in den nächsten Monaten nach und nach veröffentlicht.",
+          "In meiner neuesten Fantasy-Geschichte geht es um Zeitreisen - in Kurven der Zeit begegnet man allerdings auch einigen Figuren aus meinen historischen Romanen.",
           "Auf jeder der nachfolgenden Seiten findet Ihr Links zu den Büchern, Hintergrundinfos, Bonuskapitel und vieles mehr."
         ],
         "sections": [
@@ -204,9 +216,9 @@
         "title": "Fantasy",
         "paragraphs": [
           "What fascinates me about the fantasy genre is that there are no limits - except at some point the limits of logic within a story. I have written three trilogies, two of them urban fantasy and one classic fantasy.",
-          "The Of Elves and Wolves trilogy has been translated into English, turning into nine books in three arcs.",
-          "The Children of the Angels trilogy is now also available in English.",
-          "My newest story is about time travel - in Time Curves, you will also encounter some characters from my historical novels.",
+          "The Of Elves and Wolves trilogy has been translated into English, turning into nine books in three arcs. The Children of the Angels trilogy is now also available in English.",
+          "The translation of The Bards of Thurán is finally completed! Three books became six due to their lengths and they will be released over the course of the next months.",
+          "My newest phantastical story is about time travel - in Time Curves, you will also encounter some characters from my historical novels.",
           "On each of the following pages you will find links to the books, background information, bonus chapters and much more."
         ],
         "sections": [
@@ -360,18 +372,18 @@
             ],
             "subtitle": "Novellen und Kurzgeschichten",
             "links": [
-             {
+              {
                 "text": "LebensAbschnitt",
                 "url": "/booksites/novellas.html"
-               },
-               {
+              },
+              {
                 "text": "Tanz mit dem Wind",
                 "url": "/booksites/novellas.html"
-               },
-               {
+              },
+              {
                 "text": "Bonusgeschichte",
                 "url": "/booksites/girl-with-gentle-eyes.html"
-               }
+              }
             ]
           }
         ]
@@ -391,24 +403,25 @@
             ],
             "subtitle": "Novellas and short stories",
             "links": [
-               {
+              {
                 "text": "LifeStages",
                 "url": "/booksites/novellas.html"
-               },
-               {
+              },
+              {
                 "text": "Dance the Wind",
                 "url": "/booksites/novellas.html"
-               },
-               {
+              },
+              {
                 "text": "Bonus story",
                 "url": "/booksites/girl-with-gentle-eyes.html"
-               }
+              }
             ]
           }
         ]
       }
     }
-  },{
+  },
+  {
     "siteId": "buy",
     "translationExists": "true",
     "languages": {
@@ -429,18 +442,18 @@
             ],
             "subtitle": "Links",
             "links": [
-             {
+              {
                 "text": "Anna K. Thomas bei Amazon",
                 "url": "https://www.amazon.de/stores/Anna-K.-Thomas/author/B073SF49JG?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true"
-               },
-               {
+              },
+              {
                 "text": "Anna K. Thomas bei Tredition",
                 "url": "https://shop.tredition.com/search/QW5uYSBLLiBUaG9tYXM="
-               },
-               {
+              },
+              {
                 "text": "Anna K. Thomas bei Anderlandbooks.com",
                 "url": "https://anderlandbooks.com/authors#anna"
-               }
+              }
             ]
           }
         ]
@@ -448,12 +461,12 @@
       "en": {
         "title": "Where can I get the books?",
         "paragraphs": [
-         "A disclaimer up front: The market is constantly changing, especially with all this AI crap that's becoming more and more prevalent.",
-         "All of my books are currently listed on Amazon, generally available as eBooks, paperbacks, and hardcovers. One book was narrated by Max Müller and is available as an audiobook.",
-         "All books have been written by me, not some weird AI. And as far as I know, all of my cover pictures haeve been created my real artists, too.",
-         "With a few exceptions, the German books are available in stores, as well as in epub and hardcover formats, available for purchase at Tredition.",
-         "English books can also be purchased directly through the website anderlandbooks.com. You will then receive a downloadable e-pub that can be used on standard e-readers."
-       ],
+          "A disclaimer up front: The market is constantly changing, especially with all this AI crap that's becoming more and more prevalent.",
+          "All of my books are currently listed on Amazon, generally available as eBooks, paperbacks, and hardcovers. One book was narrated by Max Müller and is available as an audiobook.",
+          "All books have been written by me, not some weird AI. And as far as I know, all of my cover pictures haeve been created my real artists, too.",
+          "With a few exceptions, the German books are available in stores, as well as in epub and hardcover formats, available for purchase at Tredition.",
+          "English books can also be purchased directly through the website anderlandbooks.com. You will then receive a downloadable e-pub that can be used on standard e-readers."
+        ],
         "sections": [
           {
             "paragraphs": [
@@ -462,18 +475,18 @@
             ],
             "subtitle": "Links",
             "links": [
-             {
+              {
                 "text": "Anna K. Thomas bei Amazon",
                 "url": "https://www.amazon.de/stores/Anna-K.-Thomas/author/B073SF49JG?ref=ap_rdr&store_ref=ap_rdr&isDramIntegrated=true&shoppingPortalEnabled=true"
-               },
-               {
+              },
+              {
                 "text": "Anna K. Thomas bei Tredition",
                 "url": "https://shop.tredition.com/search/QW5uYSBLLiBUaG9tYXM="
-               },
-               {
+              },
+              {
                 "text": "Anna K. Thomas bei Anderlandbooks.com",
                 "url": "https://anderlandbooks.com/authors#anna"
-               }
+              }
             ]
           }
         ]
